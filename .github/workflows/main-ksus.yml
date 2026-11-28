@@ -48,7 +48,7 @@ on:
       brand_name:
         description: "Kernel Branding (empty = stock version string)"
         type: string
-        default: 8-00018-g9c82b71884fd-ab14885418
+        default: "8-00034-g07e392586056-ab15935128"
       release_tag:
         description: "Release Tag (e.g., r1, r2, etc.)"
         type: string
