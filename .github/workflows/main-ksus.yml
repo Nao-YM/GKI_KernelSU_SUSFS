@@ -65,7 +65,7 @@ on:
         options:
           - latest
           - verified
-        default: verified
+        default: "verified"
       root_flavor:
         description: "Root Flavor"
         type: choice
